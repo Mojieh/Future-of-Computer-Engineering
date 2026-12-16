@@ -261,6 +261,3 @@ McKinsey برای تهیه این گزارش از مدل‌سازی بازار �
 در نهایت، مزیت رقابتی مهندسان کامپیوتر در آینده به توانایی آن‌ها در استفاده مؤثر از فناوری، سازگاری با تغییرات و یادگیری مستمر وابسته خواهد بود.
 
  
-
-**لینک گزارش:**  
-https://www.mckinsey.com/mgi/our-research/a-new-future-of-work-the-race-to-deploy-ai-and-raise-skills-in-europe-and-beyond
